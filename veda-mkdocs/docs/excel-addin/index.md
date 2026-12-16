@@ -19,6 +19,12 @@ Commands appear in two places and do the same things:
 
 You do not use the add-in without VEDA 2.0. Connection details are in [How we connect](how-we-connect.md). How the open workbook is tied to a model is in [How models are linked](how-models-are-linked.md). You can also insert and evaluate tag tables on a file that is **not** under a model folder; see [Files outside the model](files-outside-the-model.md).
 
+!!! note "Server Version (coming soon)"
+    Currently, the VEDA Excel Add-In does not work when two or more users are
+    using it simultaneously on the same machine. It works correctly when each
+    user uses it at separate times. Support for simultaneous use by multiple
+    users is coming soon.
+
 ## Ribbon layout
 
 The **VEDA** tab is organized into six groups:

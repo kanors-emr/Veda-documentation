@@ -69,6 +69,8 @@ Install the VEDA Excel Add-In on a PC that already has Microsoft Excel. The add-
 5. Start Excel.
 6. Confirm the **VEDA** tab appears on the ribbon.
 
+If Windows reports **Deployment and application do not have matching security zones**, unblock the downloaded zip and install again. See [Troubleshooting](troubleshooting.md#deployment-and-application-do-not-have-matching-security-zones).
+
 Optional check: open **VEDA → About** and note the version.
 
 ## Upgrade

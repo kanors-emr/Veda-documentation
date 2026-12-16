@@ -2,6 +2,17 @@
 
 Use this page for common problems.
 
+## Deployment and application do not have matching security zones
+
+This message can appear when you install the add-in by running `Veda.ExcelAddIn.vsto` or `setup.exe` (see the attached image below).
+
+![Microsoft Office Customization Installer: deployment and application do not have matching security zones](../images/excel-addin/excel-addin_security-zones.png)
+
+1. Right-click the downloaded `VedaExcelAddIn_<version>.zip`.
+2. Choose **Properties**.
+3. On the **General** tab, tick **Unblock**, then click **OK**.
+4. Extract the zip again and run `Veda.ExcelAddIn.vsto` or `setup.exe`.
+
 ## No VEDA tab / add-in not loaded
 
 | Check | Action |
